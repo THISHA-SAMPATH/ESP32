@@ -7,8 +7,8 @@
 #define DHTTYPE DHT11
 DHT dht(DHTPIN, DHTTYPE);
 
-const char* ssid = "Airtel_jaga_6001";
-const char* password = "air36300";
+const char* ssid = "";
+const char* password = "";
 
 const char* host = "itesopcbbtzqvjwnolzf.supabase.co";
 const char* endpoint = "/rest/v1/sensor_data";
